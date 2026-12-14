@@ -266,6 +266,42 @@ body.blurred #app,body.blurred #chat,body.blurred #chatBtn,body.blurred #chatTip
 .calc .acts .btn{padding:.6em 1.2em;font-size:1rem}
 @media(max-width:700px){.calc .cg{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.calc select,.calc input{font-size:.92rem}.calc .acts .btn{width:100%}.calc summary{font-size:1.15rem;padding:16px}.calc .cbody{padding:0 16px 18px}}
+
+.disc{background:radial-gradient(circle at 15% 20%,#2a4a37 0%,#172F22 55%,#0f2018 100%);color:#e8efe9;padding:76px 0;position:relative;overflow:hidden}
+.disc .top{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center}
+.disc .seal{width:190px;height:190px;border-radius:50%;background:#e9b949;color:#172F22;display:grid;place-items:center;text-align:center;box-shadow:0 0 0 8px rgba(233,185,73,.25),0 18px 40px rgba(0,0,0,.4);font-family:'League Spartan',sans-serif;border:4px dashed rgba(23,47,34,.35)}
+.disc .seal b{display:block;font-size:4.2rem;line-height:.9;font-weight:700}.disc .seal span{display:block;font-size:1.5rem;font-weight:700;letter-spacing:3px}
+.disc .eyebrow{color:#e9b949}
+.disc h2{color:#fff;font-size:clamp(2rem,4vw,3rem);margin-bottom:12px}
+.disc h2 em{font-style:normal;color:#e9b949}
+.disc .lead{font-size:1.15rem;max-width:720px;margin:0}
+.disc .groups{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.disc .grp{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:24px;display:flex;gap:16px;align-items:flex-start}
+.disc .grp .ic{flex:0 0 58px;height:58px;border-radius:50%;background:#e9b949;display:grid;place-items:center}
+.disc .grp .ic svg{width:30px;height:30px;fill:#172F22}
+.disc .grp h3{color:#fff;font-size:1.35rem;margin-bottom:4px}.disc .grp p{margin:0;font-size:.95rem;color:#cfe0d4}
+.disc .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px;align-items:center}
+.disc .ctas .btn-gold{background:#e9b949;color:#172F22}.disc .ctas .btn-gold:hover{background:#f3cd6f}
+.disc .note{font-size:.88rem;color:#a9bdae}
+.localstrip{display:flex;gap:18px;align-items:center;margin-top:30px;padding-top:26px;border-top:1px solid rgba(255,255,255,.15)}
+.localstrip .ic{flex:0 0 46px;height:46px;border-radius:50%;background:var(--acc);display:grid;place-items:center}.localstrip .ic svg{width:24px;height:24px;fill:#fff}
+.localstrip p{margin:0;font-size:.98rem}.localstrip b{color:#fff;font-family:'League Spartan';font-size:1.1rem}
+.pill.hot{background:#e9b949;color:#172F22;border-color:#e9b949;font-weight:700;text-decoration:none}
+.bbbf{background:#fff;padding:60px 0;border-bottom:1px solid var(--pale)}
+.bbbf .box{display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:center;background:linear-gradient(135deg,#f6faf7,#eef4f8);border:1px solid #d5e2ea;border-left:8px solid #005f86;border-radius:16px;padding:34px 40px;box-shadow:0 12px 34px rgba(0,47,108,.08)}
+.bbbf .sealw{width:150px;height:150px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 6px #e3eef4,0 10px 26px rgba(0,47,108,.18)}
+.bbbf .sealw img{width:92px;height:92px;object-fit:contain}
+.bbbf .eyebrow{color:#005f86}
+.bbbf h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-bottom:10px}
+.bbbf h2 span{color:#005f86}
+.bbbf .facts{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 0}
+.bbbf .facts div{background:#fff;border:1px solid #d5e2ea;border-radius:99px;padding:8px 16px;font-weight:600;color:var(--pri);font-size:.95rem}
+.bbbf .facts b{color:#005f86}
+.bbbf .src{font-size:.75rem;color:var(--mid);margin-top:12px}
+.bbbf .btn-bbb{background:#005f86;color:#fff;white-space:nowrap}.bbbf .btn-bbb:hover{background:#002f6c}
+@media(max-width:1000px){.disc .groups{grid-template-columns:1fr}.bbbf .box{grid-template-columns:auto 1fr;}.bbbf .box .act{grid-column:1/-1}}
+@media(max-width:560px){.disc{padding:52px 0}.disc .top{grid-template-columns:1fr;justify-items:center;text-align:center;gap:22px}.disc .seal{width:150px;height:150px}.disc .seal b{font-size:3.3rem}.disc .seal span{font-size:1.2rem}.disc .lead{margin:0 auto}.localstrip{align-items:flex-start}
+ .bbbf{padding:40px 0}.bbbf .box{grid-template-columns:1fr;justify-items:center;text-align:center;padding:28px 20px;gap:20px;border-left-width:1px;border-top:8px solid #005f86}.bbbf .facts{justify-content:center}.bbbf .sealw{width:120px;height:120px}.bbbf .sealw img{width:74px;height:74px}}
 /* responsive */
 @media(max-width:1000px){
  .hero .wrap,.split,.fin .wrap{grid-template-columns:1fr}
@@ -301,7 +337,7 @@ body.blurred #app,body.blurred #chat,body.blurred #chatBtn,body.blurred #chatTip
  <a class="brand" href="#top"><img src="images/logo.png" alt="Cypress Roofing &amp; Exteriors logo"><span>Cypress Roofing &amp; Exteriors<small>Residential &amp; Commercial</small></span></a>
  <button class="menu-btn" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
  <nav class="main" id="nav">
-  <a href="#services">Services</a><a href="#appreciation">Military &amp; Responders</a><a href="#insurance">Insurance Claims</a><a href="#areas">Service Areas</a><a href="#reviews">Reviews</a>
+  <a href="#services">Services</a><a href="#appreciation">10% Off Heroes</a><a href="#insurance">Insurance Claims</a><a href="#areas">Service Areas</a><a href="#reviews">Reviews</a>
   <a class="btn btn-pri" style="padding:.55em 1.2em" href="tel:+12566337140">Call (256) 633-7140</a>
  </nav>
 </div></header>
@@ -315,7 +351,7 @@ body.blurred #app,body.blurred #chat,body.blurred #chatBtn,body.blurred #chatTip
    <h1>North Alabama’s Trusted Roofing &amp; Exterior Contractor</h1>
    <p class="lead">Roof replacement, storm damage repair, siding, gutters, and windows — every project backed by our Workmanship Warranty of up to 10 years.</p>
    <div class="hero-ctas"><a class="btn btn-acc" href="tel:+12566337140">Call (256) 633-7140</a><a class="btn btn-ghost" href="#quote">Schedule an Inspection</a></div>
-   <div class="hero-pills"><span class="pill">Military &amp; veteran appreciation</span><span class="pill">First responders</span><span class="pill">Insurance claim help</span></div>
+   <div class="hero-pills"><a class="pill hot" href="#appreciation">★ 10% off for military, first responders &amp; firefighters</a><span class="pill">Insurance claim help</span></div>
    <div class="hero-badges" aria-label="Accreditations and profiles">
     <a class="hb" href="https://www.bbb.org/us/al/athens/profile/roofing-contractors/cypress-roofing-exteriors-0513-900281737" target="_blank" rel="noopener noreferrer"><img src="images/bbb.png" alt="BBB Accredited Business"><span>A+ Rated<small>BBB Accredited</small></span></a>
     <a class="hb" href="https://www.owenscorning.com/en-us/roofing/contractors/contractor-profile/246131" target="_blank" rel="noopener noreferrer"><img src="images/owens-corning.png" alt="Owens Corning Preferred Contractor"><span>Preferred<small>Contractor</small></span></a>
@@ -350,6 +386,16 @@ body.blurred #app,body.blurred #chat,body.blurred #chatBtn,body.blurred #chatTip
  </div>
 </div></div>
 
+
+<section class="bbbf" id="bbb"><div class="wrap"><div class="box">
+ <a class="sealw" href="https://www.bbb.org/us/al/athens/profile/roofing-contractors/cypress-roofing-exteriors-0513-900281737" target="_blank" rel="noopener noreferrer" aria-label="BBB profile"><img src="images/bbb.png" alt="BBB Accredited Business seal"></a>
+ <div><span class="eyebrow">Trusted by the Better Business Bureau</span>
+  <h2>BBB Accredited Business – <span>A+ Rating</span></h2>
+  <p style="margin:0">Cypress Roofing &amp; Exteriors has committed to upholding the BBB Standards for Trust.</p>
+  <div class="facts"><div><b>A+</b> BBB rating</div><div>Accredited since <b>June 2025</b></div><div><b>No complaints</b> in the past 3 years</div></div>
+  <p class="src">Source: Cypress’s BBB Business Profile.</p></div>
+ <div class="act"><a class="btn btn-bbb" href="https://www.bbb.org/us/al/athens/profile/roofing-contractors/cypress-roofing-exteriors-0513-900281737" target="_blank" rel="noopener noreferrer">View our BBB profile ↗</a></div>
+</div></div></section>
 
 <section id="accreditations" class="accred"><div class="wrap">
  <div class="center"><span class="eyebrow">Accredited, certified &amp; recognized</span><h2>Credentials You Can Check for Yourself</h2>
@@ -398,18 +444,20 @@ body.blurred #app,body.blurred #chat,body.blurred #chatBtn,body.blurred #chatTip
  </div>
 </div></section>
 
-<section id="appreciation"><div class="wrap">
- <div class="center"><span class="eyebrow">Serving those who serve</span><h2>Military, Veterans &amp; First Responders</h2>
- <p class="intro">Our neighbors keep North Alabama safe and strong. We’re proud to say thank you by taking great care of their homes.</p></div>
- <div class="honor">
-  <div class="hcard"><div class="badge"><svg viewBox="0 0 24 24"><path d="M5 3h2v18H5V3zm3 1h11l-2.5 4L19 12H8V4z"/></svg></div>
-   <h3>Military &amp; Veterans</h3><p>Thank you for your service. Cypress is honored to serve military families and veterans across the Shoals and North Alabama. Call and let us know — we’d love to help. <span class="ph" title="Placeholder wording — no call notes">placeholder copy</span></p><a class="btn btn-pri" href="#quote">Request an Inspection</a></div>
-  <div class="hcard"><div class="badge"><svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3zm-1 14-3.5-3.5 1.4-1.4L11 13.2l4.1-4.1 1.4 1.4L11 16z"/></svg></div>
-   <h3>First Responders</h3><p>Firefighters, police, EMS, and dispatchers show up for us. When your roof or exterior needs attention, our team will show up for you. <span class="ph" title="Placeholder wording — no call notes">placeholder copy</span></p><a class="btn btn-pri" href="#quote">Request an Inspection</a></div>
-  <div class="hcard"><div class="badge"><svg viewBox="0 0 24 24"><path d="M12 3 2 12h3v8h5v-6h4v6h5v-8h3L12 3z"/></svg></div>
-   <h3>Locally Owned &amp; Operated</h3><p>Cypress is a family-owned business rooted in Alabama. We live and work here, and we treat every project as if it were our own. As a locally owned company, we believe in protecting our neighbors first.</p><a class="btn btn-pri" href="#areas">See Where We Serve</a></div>
+<section id="appreciation" class="disc"><div class="wrap">
+ <div class="top">
+  <div class="seal" aria-hidden="true"><div><b>10%</b><span>OFF</span></div></div>
+  <div><span class="eyebrow">Serving those who serve</span>
+   <h2>10% Off for Military, First Responders &amp; Firefighters</h2>
+   <p class="lead">Thank you for protecting our country and our community. Cypress is proud to give back with 10% off your roofing or exterior project.</p></div>
  </div>
- <p class="fine">Mockup note: the military, veteran and first-responder wording is general placeholder copy. Any specific program or offer would be added only after Cypress confirms it.</p>
+ <div class="groups">
+  <div class="grp"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 16.8 6.1 20l1.3-6.6L2.5 8.9l6.6-.8L12 2z"/></svg></div><div><h3>Military</h3><p>Thank you for your service. Your 10% discount is our way of saying thanks.</p></div></div>
+  <div class="grp"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3zm-1 14-3.5-3.5 1.4-1.4L11 13.2l4.1-4.1 1.4 1.4L11 16z"/></svg></div><div><h3>First Responders</h3><p>You show up when it matters most. Now we’ll show up for you — at 10% off.</p></div></div>
+  <div class="grp"><div class="ic"><svg viewBox="0 0 24 24"><path d="M13.5 1.5s1 2.6 1 4.5c0 1.8-1.2 3.3-3 3.3S8.4 7.8 8.4 6l.1-1C6.3 7.1 5 10 5 13a7 7 0 0 0 14 0c0-4.6-2.2-8.7-5.5-11.5zM12 20a3 3 0 0 1-3-3c0-1.6 1-2.7 3-4.5 2 1.8 3 2.9 3 4.5a3 3 0 0 1-3 3z"/></svg></div><div><h3>Firefighters</h3><p>You protect our homes every day. Let us protect yours — at 10% off.</p></div></div>
+ </div>
+ <div class="ctas"><a class="btn btn-gold" href="#quote">Claim My 10% Off</a><a class="btn btn-ghost" href="tel:+12566337140">Call (256) 633-7140</a><span class="note">Just mention the discount when you call or request your inspection.</span></div>
+ <div class="localstrip"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3 2 12h3v8h5v-6h4v6h5v-8h3L12 3z"/></svg></div><p><b>Locally Owned &amp; Operated.</b> Cypress is a family-owned business rooted in Alabama. We live and work here, and we treat every project as if it were our own.</p></div>
 </div></section>
 
 <section id="insurance" class="dark usaa"><div class="wrap split">
@@ -620,8 +668,9 @@ var MAIN=['Schedule an inspection','Storm/insurance claims','USAA & military','S
 var MORE=['Schedule an inspection','Roof repair','Roof replacement','Financing','Hours & phone'];
 var KB=[
  {k:['usaa'],a:'I don’t have anything USAA-specific to share here — Cypress’s site doesn’t list a USAA partnership. What I can say: Cypress provides insurance claim assistance for homeowners and businesses, whichever carrier you have. Call '+TEL+' and the team can talk through your claim.',c:['Storm/insurance claims','Schedule an inspection','Talk to someone']},
- {k:['military','veteran','army','navy','marine','air force','service member','deployed','active duty'],a:'Thank you for your service! Cypress is proud to serve military families and veterans across North Alabama. I don’t have details on a specific program here, so please call '+TEL+' and let the team know — they’ll walk you through your options.',c:['Schedule an inspection','First responders','Service areas']},
- {k:['first responder','responder','firefighter','fire fighter','police','paramedic','ems','sheriff','officer'],a:'Thank you for all you do! Cypress appreciates our first responders and the care they show our community. For specifics on how the team can help, call '+TEL+'.',c:['Schedule an inspection','USAA & military','Service areas']},
+ {k:['military','veteran','army','navy','marine','air force','service member','deployed','active duty'],a:'Thank you for your service! Cypress offers <b>10% off</b> for military, first responders and firefighters. Just mention it when you call '+TEL+' or request your inspection.',c:['Schedule an inspection','Firefighters','Service areas']},
+ {k:['firefighter','fire fighter','fireman','firemen','fire department','fire dept','volunteer fire','first responder','responder','police','paramedic','ems','emt','sheriff','officer','dispatcher'],a:'Thank you for all you do! Cypress offers <b>10% off</b> for firefighters, first responders and military. Just mention it when you call '+TEL+' or request your inspection, and the team will take care of you.',c:['Schedule an inspection','Storm/insurance claims','Talk to someone']},
+ {k:['discount','deal','special','offer','10%','percent off'],a:'Cypress offers <b>10% off</b> for military, first responders and firefighters — our thank-you for protecting our community. Just mention it when you call '+TEL+' or request your inspection.',c:['Schedule an inspection','Financing','Talk to someone']},
  {k:['insurance','claim','adjuster','storm','hail','wind','tornado','damage','tarp'],a:'Cypress offers insurance claim assistance for homeowners and businesses across North and Central Alabama — the team documents damage with detailed photos and can meet your adjuster on site. If your roof is damaged or leaking, the Free Tarp Assistance Program is available: call or text “TARP” to '+TEL+' (24/7).',c:['Schedule an inspection','USAA & military','Talk to someone']},
  {k:['locally owned','local','family','owned','operated','who are you'],a:'Cypress Roofing & Exteriors is a family-owned, locally owned business based in Florence and serving North and Central Alabama. We’re BBB accredited (A+), licensed, bonded and insured.',c:['Service areas','Schedule an inspection','Talk to someone']},
  {k:['replace','replacement','new roof','install'],a:'Cypress installs and replaces shingle, metal and flat roofing systems using Owens Corning, GAF and James Hardie materials, backed by a Workmanship Warranty of up to 10 years.',c:['Schedule an inspection','Financing','Roof repair']},
@@ -660,7 +709,7 @@ function handle(text){
  if(low==='talk to someone'||/(human|person|someone|agent|representative|speak)/.test(low)){
   botSay('Sure! The fastest way is to call or text '+TEL+' — emergency service is available 24/7. Or I can take your name and number for a callback request.',['Leave my name & number','Hours & phone']);return;}
  if(low==='storm/insurance claims'){var k=KB[3];botSay(k.a,k.c);return;}
- if(low==='usaa & military'){botSay('Thank you to our military families and veterans! Cypress provides insurance claim assistance whichever carrier you have. The site doesn’t list a USAA partnership or a military program, so for specifics call '+TEL+'.',['Storm/insurance claims','First responders','Schedule an inspection']);return;}
+ if(low==='usaa & military'){botSay('Thank you for your service! Cypress offers <b>10% off</b> for military, first responders and firefighters. For insurance, Cypress provides claim assistance whichever carrier you have — the site doesn’t list a USAA partnership, so for USAA specifics call '+TEL+'.',['Storm/insurance claims','Firefighters','Schedule an inspection']);return;}
  if(low==='service areas'){var s=KB[8];botSay(s.a,s.c);return;}
  if(low==='hours & phone'){var h=KB[9];botSay(h.a+' Call or text: '+TEL+'.',h.c);return;}
  var m=match(text);
